@@ -6,7 +6,7 @@ permalink: /style-guide
 type: foundation
 status: draft
 workflow: crafted
-updated: 2026-11-14
+updated: 2026-11-18
 tags: []
 ---
 
@@ -60,13 +60,13 @@ Each face has one job. **To set:** the web and documents currently use different
 
 ### Headings
 
-The "Philpin world" ladder. The colour tells you the level before the words do.
+One ladder for everything: philpin.com, the apps and every document and PDF. Locked 18 November 2026.
 
 | Level | Colour | Web size | Job |
 | --- | --- | --- | --- |
-| H1 | Blue #125993 | 2.25rem, tight (−0.02em) | The page's one big heading |
-| H2 | Rust #7F2519 | 1.75rem, tight (−0.02em) | A section |
-| H3 | Blue #125993 on the web, dark blue #2C4A6E in documents (**to set**) | 1.5rem, weight 600 | A part of a section |
+| H1 | Blue #125993 | 2.25rem, tight (−0.02em) | The page's or document's one big heading |
+| H2 | Blue #125993 | 1.75rem, tight (−0.02em) | A section |
+| H3 | Dark blue #2C4A6E | 1.5rem, weight 600 | A part of a section |
 | H4 | Ink mid #333333 | 1.25rem, weight 600 | A small group |
 | H5 | Slate, small capitals | | A label above a group |
 | H6 | Ink soft #555555 | | A quiet aside |
@@ -101,10 +101,10 @@ Used for the wiki, help and editable page copy.
 | White | #FFFFFF | `--white` | What you read or act on: fields, cards, table rows |
 | Line | #E8E8E8 | `--line` | Dividers and borders |
 | Slate | #7A8F99 | `--ink-slate` | The logo slash, controls, quiet labels |
-| Blue | #125993 | `--blue` | The brand. H1, H3, the new world |
-| Dark blue | #2C4A6E | `--blue-dark` | Accent, table headers |
+| Blue | #125993 | `--blue` | The brand. H1, H2, the new world |
+| Dark blue | #2C4A6E | `--blue-dark` | H3, accent, table headers |
 | Blue tint | #EFF6FF | `--blue-tint` | Quiet blue backgrounds |
-| Rust | #7F2519 | `--rust` | H2, the old world |
+| Rust | #7F2519 | `--rust` | The old world, and nothing else |
 | Gold | #FFBF00 | `--gold` | Accent rules and highlights, sparingly |
 
 ### Slate: every grey
@@ -144,7 +144,7 @@ Soft pairs for cards and callouts on philpin.com, each a background with its own
 ### The rules
 
 - **Colour is for meaning, not decoration.** Every colour has one job, always paired with a word.
-- **Rust and blue carry meaning.** Rust is the old world (systems of record, chains, state); blue is the new (systems of engagement, networks, flow). Keep the pairing wherever both appear.
+- **Rust and blue carry meaning.** Rust is the old world (systems of record, chains, state); blue is the new (systems of engagement, networks, flow). Keep the pairing wherever both appear. Rust is never a heading colour or decoration: use it only when contrasting old and new.
 - **Slate means the slash or a control.** Put it anywhere else and it stops meaning that.
 - **White is for what you read or act on.** A field is the opposite of what it sits on: white on slate, slate on a white card.
 - **Ink is for text.** Pure black (#000000) is never drawn, except in see-through shadows.
@@ -226,7 +226,7 @@ Every table works the same way.
 Differences found between what runs today and what this page says, to settle during the philpin.com rebuild:
 
 1. **Typefaces.** The web uses Inter and Space Grotesk; documents use Avenir; the logo uses PP Fraktion Mono. Pick the faces and give each one job.
-2. **H3 colour.** Blue on the web, dark blue in documents. Pick one.
+2. ~~**H3 colour.**~~ Settled 18 November 2026: one ladder everywhere. H1 and H2 blue, H3 dark blue.
 3. **Links.** Inherit the text colour on the web, blue in documents. Pick one.
 4. **Greys.** The web uses free greys (#333, #555, #999, #E8E8E8). Decide whether they move onto the slate ladder.
 5. **Domain colours.** Personal has no deep version for light backgrounds.

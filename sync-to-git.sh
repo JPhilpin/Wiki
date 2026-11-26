@@ -1,7 +1,7 @@
 #!/bin/zsh
 # Sync Obsidian vault changes to GitHub (and deploy to Blot via Actions)
 
-cd "/Users/johnphilpin/Documents/Claude/1-PROJECTS-CLAUDE-LIVE/WIKI/Studio"
+cd "/Users/johnphilpin/Documents/Claude/1-PROJECTS-LIVE-SITES/PHILPIN-WIKI/Studio" || { echo "Wiki folder not found: /Users/johnphilpin/Documents/Claude/1-PROJECTS-LIVE-SITES/PHILPIN-WIKI/Studio"; exit 1; }
 
 # Check for changes
 git status
