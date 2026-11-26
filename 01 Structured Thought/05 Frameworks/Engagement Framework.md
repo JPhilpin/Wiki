@@ -108,7 +108,7 @@ The customer side tells you what state they are in. The business side is what ca
 - Embed and Advocate still need their own micro-stage breakdowns; Notice, Engage and Commit are now built out.
 - Engage's micro-stages are informed by a standard B2B sales-qualification stage model (stage gates, decision-maker mapping, scope/value/demo/trial progression)  -  a useful cross-check, but not every item in that kind of model translates to a self-service or online instrument. Decision-making process and true budget authority in particular resist being gathered without a live conversation; worth reviewing stage by stage for what a diagnostic can actually surface versus what still needs a human.
 - LeadQuest/DEAL's actual operating point may sit at the Symptomatic→Diagnosed transition inside Notice, not where the tools were originally scoped against.
-- Schwartz's five awareness levels (Unaware→Problem-Aware→Solution-Aware→Product-Aware→Most Aware) map closely onto Notice's first five micro-stages, cited as prior art rather than a parallel column since his model has nothing to say past the decision to buy.
+- [[Stages of Awareness|Schwartz's five awareness levels]] (Unaware→Problem-Aware→Solution-Aware→Product-Aware→Most Aware) map closely onto Notice's first five micro-stages, cited as prior art rather than a parallel column since his model has nothing to say past the decision to buy.
 
 ## Related
 
