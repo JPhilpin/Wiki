@@ -1,6 +1,6 @@
 ---
 title: Papers
-summary: Contents of the Papers section.
+summary: Index of the Papers section.
 slug: papers
 permalink: /papers
 type: section

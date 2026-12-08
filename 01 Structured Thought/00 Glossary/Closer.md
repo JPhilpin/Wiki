@@ -4,15 +4,14 @@ summary: "A person or capability that converts intention, discussion or opportun
 slug: closer
 permalink: /glossary/closer/
 type: glossary
+kind: term
 status: active
 workflow: crafted
-updated: 2026-07-25
+updated: 2026-12-09
 tags:
   - glossary
   - roles
 ---
-
-# Closer
 
 A person or capability that converts intention, discussion or opportunity into commitment and completion.
 

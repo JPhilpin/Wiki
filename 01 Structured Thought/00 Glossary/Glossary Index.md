@@ -1,6 +1,6 @@
 ---
 title: Glossary
-summary: Contents of the Glossary section.
+summary: Index of the Glossary section.
 slug: glossary
 permalink: /glossary
 type: section
@@ -39,6 +39,7 @@ The working vocabulary of Structured Thought: short definitions of the terms use
 - [[Choice]]
 - [[Clear]]
 - [[Clever]]
+- [[Closer]]
 - [[Coherence]]
 - [[Commerce]]
 - [[Communicator]]
@@ -81,10 +82,12 @@ The working vocabulary of Structured Thought: short definitions of the terms use
 
 ## F
 
+- [[Fabulous]]
 - [[Fashion]]
 - [[First]]
 - [[Flexible]]
 - [[Focus]]
+- [[Fractals]]
 - [[Framework]]
 
 ## G
@@ -94,13 +97,14 @@ The working vocabulary of Structured Thought: short definitions of the terms use
 
 ## I
 
+- [[01 Structured Thought/00 Glossary/Intelligence]]
 - [[Identity]]
 - [[Impact]]
 - [[Information]]
 - [[Infrastructure]]
 - [[Insight]]
+- [[Inspired]]
 - [[Integrity]]
-- [[01 Structured Thought/00 Glossary/Intelligence]]
 - [[Intentional]]
 
 ## K
@@ -112,6 +116,7 @@ The working vocabulary of Structured Thought: short definitions of the terms use
 - [[Language]]
 - [[Leadership]]
 - [[Learning]]
+- [[Less]]
 - [[Library]]
 
 ## M

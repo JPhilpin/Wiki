@@ -4,15 +4,14 @@ summary: "A deliberate reduction that removes what is unnecessary so that what m
 slug: less
 permalink: /glossary/less/
 type: glossary
+kind: term
 status: active
 workflow: crafted
-updated: 2026-07-25
+updated: 2026-12-09
 tags:
   - glossary
   - design
 ---
-
-# Less
 
 A deliberate reduction that removes what is unnecessary so that what matters becomes clearer and stronger.
 

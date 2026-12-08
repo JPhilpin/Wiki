@@ -1,6 +1,6 @@
 ---
 title: Deliverables
-summary: Contents of the Deliverables section.
+summary: Index of the Deliverables section.
 slug: deliverables
 permalink: /deliverables
 type: section

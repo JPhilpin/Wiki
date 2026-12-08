@@ -1,6 +1,6 @@
 ---
 title: Frameworks
-summary: Contents of the Frameworks section.
+summary: Index of the Frameworks section.
 slug: frameworks
 permalink: /frameworks
 type: section
@@ -11,8 +11,9 @@ tags:
 
 Frameworks that turn the ideas into something usable.
 
-8 pages.
+9 pages.
 
+- **[[People First Framework]]** - Structured Thought applied to people inside an organisation: purpose sets direction, two frames hold everything, five flows keep five states true, and culture, leadership and performance emerge from agreements made together and kept.
 - **[[Engagement Framework]]** - The customer journey from Everyone through Notice, Engage, Commit, Embed and Advocate, organised alongside TAM/SAM/SOM, internal ownership and the Four Es, replacing the MQL/SQL stage-conflation with a single spine.
 - **[[Exam Question]]**
 - **[[Strategic Priorities]]**

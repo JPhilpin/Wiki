@@ -1,6 +1,6 @@
 ---
 title: References
-summary: Contents of the References section.
+summary: Index of the References section.
 slug: references
 permalink: /references
 type: section

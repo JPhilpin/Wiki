@@ -1,6 +1,6 @@
 ---
 title: Orientation
-summary: Contents of the Orientation section — the rules and background behind how the Studio is built.
+summary: Index of the Orientation section — the rules and background behind how the Studio is built.
 slug: orientation
 permalink: /orientation
 type: section

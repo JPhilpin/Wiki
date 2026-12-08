@@ -1,6 +1,6 @@
 ---
 title: Concepts
-summary: Contents of the Concepts section.
+summary: Index of the Concepts section.
 slug: concepts
 permalink: /concepts
 type: section

@@ -4,15 +4,14 @@ summary: "Patterns whose organising logic repeats across different scales, allow
 slug: fractals
 permalink: /glossary/fractals/
 type: glossary
+kind: term
 status: active
 workflow: crafted
-updated: 2026-07-25
+updated: 2026-12-09
 tags:
   - glossary
   - systems
 ---
-
-# Fractals
 
 Patterns whose organising logic repeats across different scales, allowing the part to echo the whole.
 

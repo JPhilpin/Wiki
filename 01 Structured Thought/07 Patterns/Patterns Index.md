@@ -1,6 +1,6 @@
 ---
 title: Patterns
-summary: Contents of the Patterns section.
+summary: Index of the Patterns section.
 slug: patterns
 permalink: /patterns
 type: section

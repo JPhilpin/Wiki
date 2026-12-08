@@ -4,15 +4,14 @@ summary: "Exceptionally effective, distinctive or delightful in a way that excee
 slug: fabulous
 permalink: /glossary/fabulous/
 type: glossary
+kind: term
 status: active
 workflow: crafted
-updated: 2026-07-25
+updated: 2026-12-09
 tags:
   - glossary
   - quality
 ---
-
-# Fabulous
 
 Exceptionally effective, distinctive or delightful in a way that exceeds ordinary expectation.
 

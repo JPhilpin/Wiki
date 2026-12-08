@@ -1,6 +1,6 @@
 ---
 title: Domains
-summary: Contents of the Domains section.
+summary: Index of the Domains section.
 slug: domains
 permalink: /domains
 type: section

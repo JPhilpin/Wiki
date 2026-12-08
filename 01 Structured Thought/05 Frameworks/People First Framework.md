@@ -2,10 +2,10 @@
 title: "People First Framework"
 summary: "Structured Thought applied to people inside an organisation: purpose sets direction, two frames hold everything, five flows keep five states true, and culture, leadership and performance emerge from agreements made together and kept."
 slug: people-first-framework
-permalink: /candidates/people-first-framework/
+permalink: /frameworks/people-first-framework/
 type: framework
 origin: built
-status: draft
+status: active
 workflow: raw
 updated: 2026-11-12
 tags:

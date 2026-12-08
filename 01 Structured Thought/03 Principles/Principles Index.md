@@ -1,6 +1,6 @@
 ---
 title: Principles
-summary: Contents of the Principles section.
+summary: Index of the Principles section.
 slug: principles
 permalink: /principles
 type: section

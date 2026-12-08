@@ -1,6 +1,6 @@
 ---
 title: Models
-summary: Contents of the Models section.
+summary: Index of the Models section.
 slug: models
 permalink: /models
 type: section

@@ -3,3 +3,6 @@
 .obsidian/workspace-mobile.json
 .obsidian/cache
 .obsidian/plugins/*/data.json
+
+# Raw import folder: never push
+MAIL/

@@ -4,15 +4,14 @@ summary: "Moved by an idea, possibility or purpose strongly enough to generate f
 slug: inspired
 permalink: /glossary/inspired/
 type: glossary
+kind: term
 status: active
 workflow: crafted
-updated: 2026-07-25
+updated: 2026-12-09
 tags:
   - glossary
   - motivation
 ---
-
-# Inspired
 
 Moved by an idea, possibility or purpose strongly enough to generate fresh energy or action.
 

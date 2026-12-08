@@ -1,6 +1,6 @@
 ---
 title: Design Journals
-summary: Contents of the Design Journals section.
+summary: Index of the Design Journals section.
 slug: design-journals
 permalink: /design-journals
 type: section

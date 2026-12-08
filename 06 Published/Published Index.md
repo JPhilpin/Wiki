@@ -9,11 +9,12 @@ tags:
   - index
 backlinks:
   - "[[Johnisms]] (collection)"
+  - "[[Email Index|Email]] (from the archives)"
 ---
 
 Work that has been finished and published, rather than work in progress.
 
-This section contains two categories:
+This section contains three categories:
 
 ## Collections
 
@@ -26,3 +27,9 @@ Curated collections of finished work.
 A Structured THOUGHT applies the Structured Thought methodology to examine a specific subject, problem, or change, arriving at a clear position through evidence, reasoning, and perspective.
 
 *Coming soon.*
+
+## From The Archives
+
+Earlier writing, brought into the Studio with its original date and source.
+
+- **[[Email Index|Email]]** - A decade of writing against the 'email is dead' prediction, 2012 to 2022.
